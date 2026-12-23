@@ -1,5 +1,6 @@
 using UnityEngine;
 using UnityEngine.InputSystem;
+using UnityEngine.SceneManagement;
 
 public class PlayerManager : MonoBehaviour
 {
@@ -8,6 +9,7 @@ public class PlayerManager : MonoBehaviour
     [SerializeField] InputActionReference shootAction;
     [SerializeField] float playerMovSpeed;
     [SerializeField] ShootingSystem _shootingSystem;
+    [SerializeField] float shootingDelay;
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
@@ -37,12 +39,25 @@ public class PlayerManager : MonoBehaviour
 
     void Shoot()
     {
-        if (shootAction.action.WasCompletedThisFrame())
+        if (shootAction.action.IsPressed())
         {
-            _shootingSystem.ShootOneBasicBullet();
-            Debug.Log("Shot");
+            shootingDelay = shootingDelay += Time.deltaTime;
+
+            if (shootingDelay >= 0.1f)
+            {
+                shootingDelay = 0.0f;
+                _shootingSystem.ShootOneBasicBullet();
+
+            }
+
         }
       
     }
+
+    private void OnCollisionEnter2D(Collision2D collision)
+    {
+        SceneManager.LoadScene(SceneManager.GetActiveScene().name);
+    }
+
 
 }

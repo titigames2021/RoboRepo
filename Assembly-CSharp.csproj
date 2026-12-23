@@ -62,9 +62,11 @@
   </ItemGroup>
   <ItemGroup>
     <Compile Include="Assets\Scripts\Bullets\ShootingSystem.cs" />
+    <Compile Include="Assets\Scripts\Enemies\EnemyManager.cs" />
     <Compile Include="Assets\Scripts\Scenary\MoveToLeft.cs" />
+    <Compile Include="Assets\Scripts\Bullets\BulletBehaviour.cs" />
     <Compile Include="Assets\Scripts\Player\PlayerManager.cs" />
-    <Compile Include="Assets\Scripts\Bullets\BulletImpulse.cs" />
+    <Compile Include="Assets\Scripts\Player\PlayerBounds.cs" />
   </ItemGroup>
   <ItemGroup>
     <None Include="Assets\s.txt" />
