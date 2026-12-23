@@ -32,7 +32,7 @@
                 {
                     "name": "up",
                     "id": "c1761a4a-39ff-4010-85bf-54c373a52a4f",
-                    "path": "<Gamepad>/dpad/up",
+                    "path": "<Keyboard>/w",
                     "interactions": "",
                     "processors": "",
                     "groups": "",
@@ -43,7 +43,7 @@
                 {
                     "name": "down",
                     "id": "6bbd19c2-d0b0-47b6-b903-0d9ea1e4dc18",
-                    "path": "<Gamepad>/dpad/down",
+                    "path": "<Keyboard>/s",
                     "interactions": "",
                     "processors": "",
                     "groups": "",
@@ -54,7 +54,7 @@
                 {
                     "name": "left",
                     "id": "ca5796b9-1b72-4665-9995-2f109c97edb8",
-                    "path": "<Gamepad>/dpad/left",
+                    "path": "<Keyboard>/a",
                     "interactions": "",
                     "processors": "",
                     "groups": "",
@@ -65,7 +65,7 @@
                 {
                     "name": "right",
                     "id": "6744814e-17cf-4812-9273-620b16a8a8ad",
-                    "path": "<Gamepad>/dpad/right",
+                    "path": "<Keyboard>/d",
                     "interactions": "",
                     "processors": "",
                     "groups": "",
